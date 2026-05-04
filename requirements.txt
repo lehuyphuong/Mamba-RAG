@@ -1,0 +1,17 @@
+# Run:
+#   pip install numpy
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/nightly/cu130 --no-cache-dir
+#   pip install -r requirements.txt
+
+causal-conv1d>=1.4.0
+mamba-ssm>=2.2.2
+transformers>=4.39.0
+accelerate>=0.29.0
+sentence-transformers>=2.7.0
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-core>=0.2.0
+langchain-text-splitters>=0.2.0
+faiss-gpu-cu12>=1.7.2
+einops>=0.7.0
+tqdm>=4.66.0
